@@ -1,0 +1,22 @@
+Attribution and Third-Party License Notice
+
+This repository contains core simulation extensions, problem generators,
+analysis scripts, and figure scripts accompanying:
+
+  "Nonlocal magnetic regulation of energy release in black hole coronae"
+
+1. Original code in this repository (kharma_3d_ohmic/, analysis/, figures/,
+   and athena_2d_resistive/pgen/pline_harris.cpp) is distributed under the
+   BSD 3-Clause License (see LICENSE).
+
+2. Derivative extensions of Athena++ in athena_2d_resistive/ retain the
+   upstream Athena++ BSD 3-Clause License and copyright notice
+   (see athena_2d_resistive/LICENSE-ATHENA). These modifications are not an
+   official release of, and are not endorsed by, the Athena++ development
+   team or Princeton University.
+
+3. Modules in kharma_3d_ohmic/ interface with the upstream KHARMA codebase,
+   which is distributed under the BSD 3-Clause License
+   (see kharma_3d_ohmic/LICENSE-KHARMA). These modules are not an official
+   release of, and are not endorsed by, the KHARMA developers or the AFD
+   Group at UIUC.
